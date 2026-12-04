@@ -1,5 +1,7 @@
 # 🎮 The Goonies OS for Nintendo Switch
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/goodmanbcn)
+
 **A clean and lightweight CFW pack for Nintendo Switch.**
 
 The Goonies OS is a pre-configured CFW pack that brings together the essential tools needed to manage and maintain a modded Nintendo Switch.
